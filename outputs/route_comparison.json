@@ -1,0 +1,30 @@
+{
+  "fixed_15kn": {
+    "total_fuel_kg": 94737.32656241237,
+    "total_time_h": 27.689469125916123,
+    "distance_nm": 413.52936680483083,
+    "fuel_per_nm_kg": 229.09455571295513,
+    "estimated_co2_kg": 295012.0349153521
+  },
+  "optimized": {
+    "total_fuel_kg": 94737.32656241237,
+    "total_time_h": 27.689469125916123,
+    "distance_nm": 413.52936680483083,
+    "fuel_per_nm_kg": 229.09455571295513,
+    "estimated_co2_kg": 295012.0349153521
+  },
+  "fuel_reduction_pct_vs_fixed": 0.0,
+  "optimized_speeds_kn": [
+    15.0,
+    15.0,
+    15.0,
+    15.0,
+    15.0,
+    15.0,
+    15.0,
+    15.0,
+    15.0,
+    15.0
+  ],
+  "eta_limit_h": 27.689469125916123
+}
